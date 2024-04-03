@@ -1,3 +1,4 @@
 SSR
-When low sweep hit, use was 1 4
+When his low sweep hit, use ws14
 Can spam armored move
+When ss 4 hit, better follow with ws4
