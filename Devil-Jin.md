@@ -1,1 +1,2 @@
 1.fly kick: ssl or ssr (early), challenge with ff3 or b/u 4
+2. Heat smash 3rd could be ssl or ssr, but have to wait minus frame passed.
