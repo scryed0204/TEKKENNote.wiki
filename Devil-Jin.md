@@ -1,1 +1,1 @@
-1.fly kick: ssl or ssr (early), challenge with ff3
+1.fly kick: ssl or ssr (early), challenge with ff3 or b/u 4
