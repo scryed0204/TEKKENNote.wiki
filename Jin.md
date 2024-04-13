@@ -1,1 +1,1 @@
-1. ff 2 can be SSR
+1. ff 2 have very small window to be SS
