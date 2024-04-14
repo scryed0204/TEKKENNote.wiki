@@ -1,1 +1,1 @@
-1. qcb 1 is long range fast high
+1. qcb 1 is long range fast high, why not phoenix 
