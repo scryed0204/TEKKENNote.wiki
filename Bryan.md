@@ -1,0 +1,1 @@
+1. qcb 1 is long range fast high
