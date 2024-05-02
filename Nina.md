@@ -2,3 +2,4 @@
 2.  launch punish huge kick launcher <br />
 3.  punish 雙掌破 (-14)
 4.  For her d3 4 3 string, dyck second hit <br>
+5. Running 3,3 can ssr 2nd hit <br>
