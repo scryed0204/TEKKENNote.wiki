@@ -3,3 +3,4 @@
 3. fff 2 is duckable. <br>
 4. SSL <br>
 5. 3 2 can duck 2nd. <br>
+6. 1+2 is -14
