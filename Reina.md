@@ -1,3 +1,6 @@
 1. SSL <br>
 2. While crouching d/f 4, is -14 on blocked. <br>
-3. D/F 1 1, can duck second hit
+3. D/F 1 1, can duck second hit<br>
+4. D/F 1 1+2, 2nd hit (head) is -14 <br>
+5. Rolling stance 4 can ssl
+
