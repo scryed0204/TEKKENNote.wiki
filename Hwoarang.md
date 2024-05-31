@@ -3,3 +3,4 @@
 3. In stance, b3 (power crush) can be ssr <br>
 In rever stance, b3 can be ssl <br>
 4. In stance, f444 kick can duck final hit <br>
+5. Right stance, b2 can ssl <br>
