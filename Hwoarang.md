@@ -5,3 +5,4 @@ In rever stance, b3 can be ssl <br>
 4. In stance, f444 kick can duck final hit <br>
 5. Right stance, b2 can ssl <br>
 6. Right stance, d/f+4 (13f mid) > 2 3 (hh) <br>
+7. Right stance, f (44) mid is only -13 on block <br>
