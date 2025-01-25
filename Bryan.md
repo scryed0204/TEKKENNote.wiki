@@ -3,3 +3,4 @@
 3. d/f 2 3 (mid mid) is -13 <br>
 4. WS 3 is 12 frame mid counter launcher.<br>
 5. SS 2 1, duck 2nd
+6. SSR for qcb 1 and b+1
