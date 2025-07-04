@@ -8,3 +8,5 @@ In rever stance, b3 can be ssl <br>
 7. Right stance, f (44) mid is only -13 on block <br>
 8. Normal stance, b (33) mid is -19 on block <br>
 9. ff+3 , SSL
+10. b1 is -14
+11. Fly kick is -10
