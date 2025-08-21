@@ -3,3 +3,4 @@
 3. Watch out her 113 string (hhm), launch punish 3rd hit (-15) <br>
 4. 12 4 can ssr or ssl <br>
 5. 3 2, can duck 2nd <br>
+6. Try use hip lk to counter rabbit jump moves.
