@@ -1,4 +1,4 @@
-1. b/d 4 (b), 43 can be ssl
+1. b/d 4 (b), 43 can be ssl/ssr
 2. fff 4, is high <br>
 3. In stance, b3 (power crush) can be ssr <br>
 In rever stance, b3 can be ssl <br>
