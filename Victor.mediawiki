@@ -3,4 +3,4 @@
 3. Can spam armored move <br />
 4. When ss 4 hit, better follow with ws4 <br />
 5. Explosion is -18 on block
-6. 
+6. While running moves, use b4 to counter 
