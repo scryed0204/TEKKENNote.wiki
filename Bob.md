@@ -1,0 +1,1 @@
+1. In heat, u/f 1 2 2  can ssl in last hit
